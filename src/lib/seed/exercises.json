@@ -1,0 +1,1094 @@
+[
+  {
+    "name": "Barbell Bench Press",
+    "slug": "barbell-bench-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "Shoulder blades pinned back and down",
+      "Bar touches just below the nipple line",
+      "Drive the floor away with your legs",
+      "Elbows ~45° from the torso, not flared"
+    ]
+  },
+  {
+    "name": "Incline Barbell Bench Press",
+    "slug": "incline-barbell-bench-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "Bench at 30°, not 45° — higher is a shoulder press",
+      "Bar to upper chest / clavicle",
+      "Keep the lats engaged on the way down"
+    ]
+  },
+  {
+    "name": "Dumbbell Bench Press",
+    "slug": "dumbbell-bench-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "Lower until the dumbbells are level with the chest",
+      "Don't clank them together at the top",
+      "Wrists stacked over elbows"
+    ]
+  },
+  {
+    "name": "Incline Dumbbell Press",
+    "slug": "incline-dumbbell-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "shoulders",
+      "triceps"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "30–35° incline",
+      "Press slightly inward, not straight up",
+      "Control the stretch at the bottom"
+    ]
+  },
+  {
+    "name": "Dumbbell Fly",
+    "slug": "dumbbell-fly",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Soft bend in the elbows, locked for the whole set",
+      "Stretch, don't bounce",
+      "Stop short of the dumbbells touching"
+    ]
+  },
+  {
+    "name": "Cable Fly",
+    "slug": "cable-fly",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "equipment": "cable",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Lean slightly into the movement",
+      "Think 'hug a barrel'",
+      "Squeeze and hold a beat at the midline"
+    ]
+  },
+  {
+    "name": "Machine Chest Press",
+    "slug": "machine-chest-press",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "Set the seat so handles sit at mid-chest",
+      "Don't let the stack touch down"
+    ]
+  },
+  {
+    "name": "Push-Up",
+    "slug": "push-up",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "abs"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "Body in one line from heel to head",
+      "Hands under the shoulders, slightly wider",
+      "Full lockout each rep"
+    ]
+  },
+  {
+    "name": "Dip",
+    "slug": "dip",
+    "primary_muscle": "chest",
+    "secondary_muscles": [
+      "triceps",
+      "shoulders"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "Lean forward for chest, stay upright for triceps",
+      "Shoulders stay above the elbows at the bottom",
+      "Don't shrug at the top"
+    ]
+  },
+  {
+    "name": "Pec Deck",
+    "slug": "pec-deck",
+    "primary_muscle": "chest",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Elbows at chest height",
+      "Pause at peak contraction"
+    ]
+  },
+  {
+    "name": "Deadlift",
+    "slug": "deadlift",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "glutes",
+      "back",
+      "traps",
+      "lats"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "form_cues": [
+      "Bar over mid-foot, shins to the bar",
+      "Take the slack out before you pull",
+      "Hips and shoulders rise together",
+      "Lock out with the glutes, don't lean back"
+    ]
+  },
+  {
+    "name": "Romanian Deadlift",
+    "slug": "romanian-deadlift",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "glutes",
+      "back"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "form_cues": [
+      "Push the hips back, don't squat it down",
+      "Bar stays glued to the thighs",
+      "Stop when the hamstrings run out, not when the floor does"
+    ]
+  },
+  {
+    "name": "Pull-Up",
+    "slug": "pull-up",
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "back"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "vertical_pull",
+    "form_cues": [
+      "Start from a dead hang",
+      "Lead with the chest, not the chin",
+      "Pull the elbows to the back pockets"
+    ]
+  },
+  {
+    "name": "Chin-Up",
+    "slug": "chin-up",
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "vertical_pull",
+    "form_cues": [
+      "Supinated, shoulder-width grip",
+      "Full stretch at the bottom",
+      "Chest to the bar"
+    ]
+  },
+  {
+    "name": "Lat Pulldown",
+    "slug": "lat-pulldown",
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "biceps",
+      "back"
+    ],
+    "equipment": "cable",
+    "movement_pattern": "vertical_pull",
+    "form_cues": [
+      "Pull to the upper chest, not behind the neck",
+      "Lean back ~15° and hold it",
+      "Elbows drive down, not back"
+    ]
+  },
+  {
+    "name": "Barbell Row",
+    "slug": "barbell-row",
+    "primary_muscle": "back",
+    "secondary_muscles": [
+      "lats",
+      "biceps",
+      "traps"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "horizontal_pull",
+    "form_cues": [
+      "Torso 15–45° from horizontal, pick one and keep it",
+      "Pull to the lower ribs / navel",
+      "No heaving with the lower back"
+    ]
+  },
+  {
+    "name": "Pendlay Row",
+    "slug": "pendlay-row",
+    "primary_muscle": "back",
+    "secondary_muscles": [
+      "lats",
+      "traps"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "horizontal_pull",
+    "form_cues": [
+      "Dead stop on the floor between reps",
+      "Torso stays parallel throughout",
+      "Explode up, control down"
+    ]
+  },
+  {
+    "name": "Dumbbell Row",
+    "slug": "dumbbell-row",
+    "primary_muscle": "lats",
+    "secondary_muscles": [
+      "back",
+      "biceps"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "horizontal_pull",
+    "form_cues": [
+      "Brace on a bench, flat back",
+      "Pull the elbow past the ribs",
+      "Let the shoulder blade move — don't lock it"
+    ]
+  },
+  {
+    "name": "Seated Cable Row",
+    "slug": "seated-cable-row",
+    "primary_muscle": "back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "equipment": "cable",
+    "movement_pattern": "horizontal_pull",
+    "form_cues": [
+      "Chest up, knees soft",
+      "Squeeze the blades together at the end",
+      "No rowing with the torso"
+    ]
+  },
+  {
+    "name": "T-Bar Row",
+    "slug": "t-bar-row",
+    "primary_muscle": "back",
+    "secondary_muscles": [
+      "lats",
+      "biceps"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "horizontal_pull",
+    "form_cues": [
+      "Chest against the pad if the machine has one",
+      "Hips back, spine neutral"
+    ]
+  },
+  {
+    "name": "Face Pull",
+    "slug": "face-pull",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [
+      "traps",
+      "back"
+    ],
+    "equipment": "cable",
+    "movement_pattern": "horizontal_pull",
+    "form_cues": [
+      "Rope at eye height",
+      "Pull to the forehead, elbows high",
+      "Externally rotate at the end — this is the point of the exercise"
+    ]
+  },
+  {
+    "name": "Straight-Arm Pulldown",
+    "slug": "straight-arm-pulldown",
+    "primary_muscle": "lats",
+    "secondary_muscles": [],
+    "equipment": "cable",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Arms stay straight",
+      "Hinge slightly, push the bar to the thighs"
+    ]
+  },
+  {
+    "name": "Shrug",
+    "slug": "shrug",
+    "primary_muscle": "traps",
+    "secondary_muscles": [],
+    "equipment": "barbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Straight up, not in circles",
+      "Pause at the top",
+      "Don't use the biceps"
+    ]
+  },
+  {
+    "name": "Back Extension",
+    "slug": "back-extension",
+    "primary_muscle": "back",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "hinge",
+    "form_cues": [
+      "Round-free, neutral spine",
+      "Squeeze the glutes to finish",
+      "Don't hyperextend past neutral"
+    ]
+  },
+  {
+    "name": "Overhead Press",
+    "slug": "overhead-press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [
+      "triceps",
+      "abs"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "vertical_push",
+    "form_cues": [
+      "Squeeze the glutes, ribs down",
+      "Move the head back, then through the window",
+      "Full lockout with the biceps by the ears"
+    ]
+  },
+  {
+    "name": "Seated Dumbbell Shoulder Press",
+    "slug": "seated-dumbbell-shoulder-press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "vertical_push",
+    "form_cues": [
+      "Back flat on the pad",
+      "Lower until the elbows are at 90°",
+      "Don't clash the dumbbells overhead"
+    ]
+  },
+  {
+    "name": "Arnold Press",
+    "slug": "arnold-press",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [
+      "triceps"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "vertical_push",
+    "form_cues": [
+      "Start palms-in at the chin",
+      "Rotate as you press",
+      "Control the rotation on the way down"
+    ]
+  },
+  {
+    "name": "Lateral Raise",
+    "slug": "lateral-raise",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Lead with the elbows",
+      "Stop at shoulder height",
+      "Light weight, strict — this is not a shrug"
+    ]
+  },
+  {
+    "name": "Cable Lateral Raise",
+    "slug": "cable-lateral-raise",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [],
+    "equipment": "cable",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Cable from the low pulley behind you",
+      "Constant tension through the whole arc"
+    ]
+  },
+  {
+    "name": "Rear Delt Fly",
+    "slug": "rear-delt-fly",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [
+      "back",
+      "traps"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Hinge to ~45°",
+      "Thumbs down, elbows soft",
+      "Squeeze behind you, not up"
+    ]
+  },
+  {
+    "name": "Upright Row",
+    "slug": "upright-row",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [
+      "traps",
+      "biceps"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "vertical_pull",
+    "form_cues": [
+      "Wider than shoulder grip to spare the shoulders",
+      "Stop at chest height"
+    ]
+  },
+  {
+    "name": "Barbell Curl",
+    "slug": "barbell-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Elbows pinned to the ribs",
+      "No hip swing",
+      "Control the negative for 2 seconds"
+    ]
+  },
+  {
+    "name": "Dumbbell Curl",
+    "slug": "dumbbell-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Supinate as you curl",
+      "Full extension at the bottom"
+    ]
+  },
+  {
+    "name": "Hammer Curl",
+    "slug": "hammer-curl",
+    "primary_muscle": "forearms",
+    "secondary_muscles": [
+      "biceps"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Neutral grip throughout",
+      "Hits the brachialis — go heavier than a supinated curl"
+    ]
+  },
+  {
+    "name": "Incline Dumbbell Curl",
+    "slug": "incline-dumbbell-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Bench at 45–60°",
+      "Let the arms hang behind the torso for the stretch"
+    ]
+  },
+  {
+    "name": "Preacher Curl",
+    "slug": "preacher-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": [],
+    "equipment": "barbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Armpits into the top of the pad",
+      "Don't fully lock out under load at the bottom"
+    ]
+  },
+  {
+    "name": "Cable Curl",
+    "slug": "cable-curl",
+    "primary_muscle": "biceps",
+    "secondary_muscles": [
+      "forearms"
+    ],
+    "equipment": "cable",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Constant tension",
+      "Step back so the cable pulls down and slightly behind"
+    ]
+  },
+  {
+    "name": "Close-Grip Bench Press",
+    "slug": "close-grip-bench-press",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [
+      "chest",
+      "shoulders"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "horizontal_push",
+    "form_cues": [
+      "Shoulder-width grip, not narrower",
+      "Elbows tucked",
+      "Bar to the lower chest"
+    ]
+  },
+  {
+    "name": "Triceps Pushdown",
+    "slug": "triceps-pushdown",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "cable",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Elbows locked at the sides",
+      "Full extension, squeeze at the bottom",
+      "Lean in slightly, don't shrug"
+    ]
+  },
+  {
+    "name": "Overhead Cable Extension",
+    "slug": "overhead-cable-extension",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "cable",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Long head gets the stretch overhead",
+      "Keep the elbows narrow"
+    ]
+  },
+  {
+    "name": "Skull Crusher",
+    "slug": "skull-crusher",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "barbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Lower to the forehead or just behind the head",
+      "Upper arms stay still",
+      "EZ bar is kinder on the wrists"
+    ]
+  },
+  {
+    "name": "Dumbbell Kickback",
+    "slug": "dumbbell-kickback",
+    "primary_muscle": "triceps",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Upper arm parallel to the floor",
+      "Squeeze at full extension"
+    ]
+  },
+  {
+    "name": "Wrist Curl",
+    "slug": "wrist-curl",
+    "primary_muscle": "forearms",
+    "secondary_muscles": [],
+    "equipment": "dumbbell",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Forearms on the thighs",
+      "Full range, let the bar roll to the fingertips"
+    ]
+  },
+  {
+    "name": "Back Squat",
+    "slug": "back-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings",
+      "abs"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "squat",
+    "form_cues": [
+      "Brace hard before you unrack, not after",
+      "Knees track over the toes",
+      "Hit depth — hip crease below the knee",
+      "Drive the whole foot through the floor"
+    ]
+  },
+  {
+    "name": "Front Squat",
+    "slug": "front-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "abs"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "squat",
+    "form_cues": [
+      "Elbows high, chest tall",
+      "Upright torso, more quad than back",
+      "Rack position over grip — fingers can be loose"
+    ]
+  },
+  {
+    "name": "Leg Press",
+    "slug": "leg-press",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "squat",
+    "form_cues": [
+      "Feet mid-platform, shoulder width",
+      "Don't let the lower back round at the bottom",
+      "Stop just short of lockout"
+    ]
+  },
+  {
+    "name": "Hack Squat",
+    "slug": "hack-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "squat",
+    "form_cues": [
+      "Feet slightly forward",
+      "Deep but controlled",
+      "Heels stay down"
+    ]
+  },
+  {
+    "name": "Bulgarian Split Squat",
+    "slug": "bulgarian-split-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "lunge",
+    "form_cues": [
+      "Rear foot elevated ~knee height",
+      "Front shin vertical for glutes, forward for quads",
+      "This one hurts more than it looks"
+    ]
+  },
+  {
+    "name": "Walking Lunge",
+    "slug": "walking-lunge",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "lunge",
+    "form_cues": [
+      "Long step, torso upright",
+      "Push through the front heel"
+    ]
+  },
+  {
+    "name": "Goblet Squat",
+    "slug": "goblet-squat",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "glutes",
+      "abs"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "squat",
+    "form_cues": [
+      "Dumbbell at the chest, elbows inside the knees",
+      "Great warm-up for heavy squats"
+    ]
+  },
+  {
+    "name": "Leg Extension",
+    "slug": "leg-extension",
+    "primary_muscle": "quads",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Pad on the shin, not the ankle joint",
+      "Pause and squeeze at full extension"
+    ]
+  },
+  {
+    "name": "Lying Leg Curl",
+    "slug": "lying-leg-curl",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [
+      "calves"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Hips stay down on the pad",
+      "Control the negative"
+    ]
+  },
+  {
+    "name": "Seated Leg Curl",
+    "slug": "seated-leg-curl",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "More stretch than the lying version",
+      "Strap the hips down if you can"
+    ]
+  },
+  {
+    "name": "Nordic Curl",
+    "slug": "nordic-curl",
+    "primary_muscle": "hamstrings",
+    "secondary_muscles": [],
+    "equipment": "bodyweight",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Lower as slowly as you can control",
+      "Push back up with the hands if needed"
+    ]
+  },
+  {
+    "name": "Hip Thrust",
+    "slug": "hip-thrust",
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "form_cues": [
+      "Bench under the shoulder blades",
+      "Chin tucked, ribs down",
+      "Full lockout, pause a second at the top"
+    ]
+  },
+  {
+    "name": "Glute Bridge",
+    "slug": "glute-bridge",
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "hinge",
+    "form_cues": [
+      "Heels close to the glutes",
+      "Squeeze hard at the top"
+    ]
+  },
+  {
+    "name": "Standing Calf Raise",
+    "slug": "standing-calf-raise",
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Full stretch at the bottom, pause",
+      "Rise all the way onto the big toe",
+      "Slow — calves don't respond to bouncing"
+    ]
+  },
+  {
+    "name": "Seated Calf Raise",
+    "slug": "seated-calf-raise",
+    "primary_muscle": "calves",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Targets the soleus",
+      "Pause 2 seconds in the stretch"
+    ]
+  },
+  {
+    "name": "Hip Abduction",
+    "slug": "hip-abduction",
+    "primary_muscle": "glutes",
+    "secondary_muscles": [],
+    "equipment": "machine",
+    "movement_pattern": "isolation",
+    "form_cues": [
+      "Lean forward slightly for more glute medius",
+      "Hold the outer position"
+    ]
+  },
+  {
+    "name": "Hanging Leg Raise",
+    "slug": "hanging-leg-raise",
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "form_cues": [
+      "Posteriorly tilt the pelvis — curl, don't just lift",
+      "No swinging"
+    ]
+  },
+  {
+    "name": "Cable Crunch",
+    "slug": "cable-crunch",
+    "primary_muscle": "abs",
+    "secondary_muscles": [],
+    "equipment": "cable",
+    "movement_pattern": "core",
+    "form_cues": [
+      "Flex the spine, don't hinge at the hips",
+      "Elbows stay fixed relative to the head"
+    ]
+  },
+  {
+    "name": "Plank",
+    "slug": "plank",
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "shoulders"
+    ],
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "form_cues": [
+      "Squeeze glutes and quads",
+      "Ribs down, no sagging hips",
+      "Breathe"
+    ]
+  },
+  {
+    "name": "Ab Wheel Rollout",
+    "slug": "ab-wheel-rollout",
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "lats",
+      "shoulders"
+    ],
+    "equipment": "other",
+    "movement_pattern": "core",
+    "form_cues": [
+      "Keep the ribs down, no lumbar extension",
+      "Go only as far as you can come back from"
+    ]
+  },
+  {
+    "name": "Russian Twist",
+    "slug": "russian-twist",
+    "primary_muscle": "obliques",
+    "secondary_muscles": [
+      "abs"
+    ],
+    "equipment": "plate",
+    "movement_pattern": "core",
+    "form_cues": [
+      "Rotate from the torso, not the arms",
+      "Heels down if the lower back complains"
+    ]
+  },
+  {
+    "name": "Pallof Press",
+    "slug": "pallof-press",
+    "primary_muscle": "abs",
+    "secondary_muscles": [
+      "obliques"
+    ],
+    "equipment": "cable",
+    "movement_pattern": "core",
+    "form_cues": [
+      "Resist the rotation — that's the whole exercise",
+      "Press straight out from the sternum"
+    ]
+  },
+  {
+    "name": "Dead Bug",
+    "slug": "dead-bug",
+    "primary_muscle": "abs",
+    "secondary_muscles": [],
+    "equipment": "bodyweight",
+    "movement_pattern": "core",
+    "form_cues": [
+      "Lower back pinned to the floor",
+      "Slow, opposite arm and leg"
+    ]
+  },
+  {
+    "name": "Power Clean",
+    "slug": "power-clean",
+    "primary_muscle": "full_body",
+    "secondary_muscles": [
+      "traps",
+      "quads",
+      "glutes",
+      "back"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "hinge",
+    "form_cues": [
+      "Same start as a deadlift",
+      "Explode through triple extension",
+      "Catch with the elbows fast and high"
+    ]
+  },
+  {
+    "name": "Barbell Overhead Carry",
+    "slug": "barbell-overhead-carry",
+    "primary_muscle": "shoulders",
+    "secondary_muscles": [
+      "abs",
+      "traps"
+    ],
+    "equipment": "barbell",
+    "movement_pattern": "carry",
+    "form_cues": [
+      "Lock the elbows, ribs down",
+      "Walk slow and controlled"
+    ]
+  },
+  {
+    "name": "Farmer's Walk",
+    "slug": "farmer-s-walk",
+    "primary_muscle": "forearms",
+    "secondary_muscles": [
+      "traps",
+      "abs"
+    ],
+    "equipment": "dumbbell",
+    "movement_pattern": "carry",
+    "form_cues": [
+      "Tall posture, shoulders back",
+      "Short quick steps"
+    ]
+  },
+  {
+    "name": "Kettlebell Swing",
+    "slug": "kettlebell-swing",
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings",
+      "back"
+    ],
+    "equipment": "kettlebell",
+    "movement_pattern": "hinge",
+    "form_cues": [
+      "Hinge, don't squat",
+      "Snap the hips — the arms are just rope",
+      "Bell floats, don't lift it with the shoulders"
+    ]
+  },
+  {
+    "name": "Treadmill Run",
+    "slug": "treadmill-run",
+    "primary_muscle": "full_body",
+    "secondary_muscles": [
+      "quads",
+      "calves"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "form_cues": [
+      "Log minutes in the notes field"
+    ]
+  },
+  {
+    "name": "Stationary Bike",
+    "slug": "stationary-bike",
+    "primary_muscle": "quads",
+    "secondary_muscles": [
+      "calves"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "form_cues": [
+      "Seat height: slight knee bend at the bottom"
+    ]
+  },
+  {
+    "name": "Rowing Machine",
+    "slug": "rowing-machine",
+    "primary_muscle": "back",
+    "secondary_muscles": [
+      "lats",
+      "quads",
+      "biceps"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "form_cues": [
+      "Legs, then back, then arms. Reverse on the recovery"
+    ]
+  },
+  {
+    "name": "Stair Climber",
+    "slug": "stair-climber",
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "quads",
+      "calves"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "form_cues": [
+      "Don't lean on the handles"
+    ]
+  },
+  {
+    "name": "Incline Treadmill Walk",
+    "slug": "incline-treadmill-walk",
+    "primary_muscle": "glutes",
+    "secondary_muscles": [
+      "hamstrings",
+      "calves"
+    ],
+    "equipment": "machine",
+    "movement_pattern": "cardio",
+    "form_cues": [
+      "12% incline, 5 km/h is the classic",
+      "Hands off the rails"
+    ]
+  }
+]
